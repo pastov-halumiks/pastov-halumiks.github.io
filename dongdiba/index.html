@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>懂Ｂ帝_体育赛事预测推荐_资深足球篮球专家解析</title>
+<meta name="description" content="懂Ｂ帝是专注足球、篮球赛事分析的中文体育数据平台，提供赛前情报、盘口解读、专家推荐与长期命中记录，助力理性观赛。">
+<meta name="keywords" content="懂Ｂ帝,体育赛事预测,足球篮球分析,赛前情报,盘口解读">
+<meta name="author" content="懂Ｂ帝">
+<meta property="og:title" content="懂Ｂ帝_体育赛事预测推荐_资深足球篮球专家解析">
+<meta property="og:description" content="懂Ｂ帝提供足球篮球赛事情报、盘口解读、专家推荐与长期命中记录，倡导理性观赛。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.dongbidi.example/">
+<style>
+:root{
+  --primary:#0f5c56;
+  --primary-dark:#0a423e;
+  --primary-soft:#e6f2f0;
+  --accent:#d98324;
+  --accent-soft:#fdf1e2;
+  --ink:#16241f;
+  --muted:#5b6b65;
+  --line:#d7e2de;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--primary),var(--accent));z-index:120}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.65rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px}
+.brand .mark{
+  width:40px;height:40px;border-radius:12px;flex:none;
+  background:linear-gradient(140deg,var(--primary),#1c7f76);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(15,92,86,.28);
+}
+.brand .logo-text{font-size:1.15rem;line-height:1.2}
+.brand small{display:block;font-weight:500;font-size:.7rem;color:var(--muted);letter-spacing:2px}
+.nav-toggle{
+  display:none;background:var(--primary-soft);border:1px solid var(--line);
+  color:var(--primary-dark);padding:.45rem .75rem;border-radius:10px;font-size:.9rem;
+}
+.main-nav ul{display:flex;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--muted);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark)}
+.main-nav a.active{background:var(--primary);color:#fff}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:10px;
+  font-weight:700;font-size:.9rem;border:none;transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,131,36,.35)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 500px at 80% -10%,#1d7f76 0%,transparent 60%),linear-gradient(160deg,#0a423e,#0f5c56 55%,#127267);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.2;margin:0 0 .8rem;letter-spacing:.5px}
+.hero h1 span{color:#ffd9a8}
+.hero-lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#d7ecea;margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(217,131,36,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.8rem;max-width:36em}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.45rem;line-height:1.2;color:#ffd9a8}
+.stat span{font-size:.82rem;color:#cbe4e1}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:1.1rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:14px}
+.hero-card h2{font-size:1.02rem;margin:.8rem 0 .3rem}
+.hero-card p{font-size:.86rem;color:var(--muted);margin:0}
+.hero-card .pill{
+  display:inline-block;font-size:.7rem;background:var(--primary-soft);color:var(--primary-dark);
+  padding:.18rem .6rem;border-radius:99px;font-weight:700;margin-bottom:.5rem;
+}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.eyebrow{font-size:.78rem;letter-spacing:3px;color:var(--accent);font-weight:800;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.35rem 0 .5rem;line-height:1.3}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:#eef5f4}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-list{display:grid;gap:.85rem;margin-top:1rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem}
+.about-list .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:.55rem}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.figure img{width:100%}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem;text-align:center;transition:transform .25s,box-shadow .25s}
+.metric:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.metric b{display:block;font-size:1.7rem;color:var(--primary);line-height:1.2}
+.metric span{font-size:.85rem;color:var(--muted)}
+
+/* 筛选 + 卡片 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:99px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.35rem .5rem .35rem .9rem}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:11rem;color:var(--ink)}
+.search-box button{background:var(--primary-soft);border:none;color:var(--primary-dark);border-radius:99px;padding:.32rem .85rem;font-size:.82rem;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd6d1}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--primary-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(10,66,62,.86);color:#fff;
+  font-size:.72rem;padding:.22rem .65rem;border-radius:99px;font-weight:700;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.4}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.actions{display:flex;gap:.4rem}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:9px;padding:.25rem .55rem;
+  font-size:.78rem;color:var(--muted);display:inline-flex;align-items:center;gap:.25rem;transition:all .2s;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.liked{background:var(--accent-soft);border-color:#e9b87e;color:#b96a12}
+.act.saved{background:var(--primary-soft);border-color:#a9cec9;color:var(--primary-dark)}
+.empty{
+  grid-column:1/-1;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.4rem 1rem;color:var(--muted);
+}
+
+/* 时间轴 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--primary),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.3rem .8rem}
+.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--primary)}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline strong{display:block;margin:.1rem 0 .25rem;font-size:1rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* 双栏内容 */
+.split{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start}
+.article-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.4vw,1.8rem);box-shadow:var(--shadow)}
+.article-panel h3{margin:1.4rem 0 .5rem;font-size:1.08rem}
+.article-panel h3:first-child{margin-top:0}
+.article-panel p{margin:0 0 .9rem;font-size:.95rem;color:#33423d}
+.side-panel{display:grid;gap:1rem}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.side-card h4{margin:0 0 .7rem;font-size:.98rem}
+.side-card p{margin:0;font-size:.86rem;color:var(--muted)}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag-cloud span{background:var(--primary-soft);color:var(--primary-dark);font-size:.78rem;padding:.22rem .65rem;border-radius:99px;font-weight:600}
+
+/* FAQ */
+.faq{display:grid;gap:.65rem;max-width:60em}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:#bcd6d1;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq .answer{padding:0 1.1rem 1rem;font-size:.9rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.8rem}
+
+/* 合作/订阅 */
+.cta-band{
+  background:linear-gradient(135deg,#0a423e,#147569);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,3.5vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 22px 50px rgba(10,66,62,.25);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.cta-band p{margin:0;color:#cde5e2;font-size:.94rem}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:11rem;border:none;border-radius:12px;padding:.75rem .95rem;font-size:.92rem;outline:none;color:var(--ink);
+}
+.subscribe button{background:var(--accent);color:#fff;border:none;border-radius:12px;padding:.75rem 1.2rem;font-weight:700}
+.subscribe button:hover{filter:brightness(1.07)}
+.form-msg{font-size:.82rem;margin-top:.6rem;color:#ffd9a8;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#0c1f1c;color:#b9cfcb;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer p,footer li{font-size:.85rem;line-height:1.9}
+footer a:hover{color:#ffd9a8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ba8a4}
+
+/* 浮动 */
+.fab{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:110}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--primary);color:#fff;
+  font-size:1rem;box-shadow:0 10px 24px rgba(15,92,86,.35);display:grid;place-items:center;transition:transform .2s,background .2s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--primary-dark)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .3s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast + 弹层 */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(10,66,62,.95);color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:130;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,32,29,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:140;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.5rem;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{font-size:.9rem;color:var(--muted);margin:0 0 .8rem}
+.modal label{display:block;font-size:.84rem;font-weight:700;margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);outline:none;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(15,92,86,.14)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+.modal-actions .ghost{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem 1rem;color:var(--muted);font-weight:600}
+.modal-actions .solid{background:var(--primary);border:none;border-radius:10px;padding:.55rem 1.2rem;color:#fff;font-weight:700}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(0,0,0,.10);display:none;padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{padding:.65rem .7rem}
+  .header-cta{display:none}
+  .grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box input{width:100%}
+  .search-box{flex:1;min-width:14rem}
+  .toolbar{gap:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"懂Ｂ帝",
+  "url":"https://www.dongbidi.example/",
+  "logo":"https://www.dongbidi.example/logo.png",
+  "description":"懂Ｂ帝是专注足球、篮球赛事分析的中文体育数据平台，提供赛前情报、盘口解读、专家推荐与长期命中记录，助力理性观赛。",
+  "areaServed":"CN",
+  "sameAs":["https://www.dongbidi.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"懂Ｂ帝",
+  "url":"https://www.dongbidi.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dongbidi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="懂Ｂ帝首页">
+      <span class="mark" aria-hidden="true">懂</span>
+      <span>
+        <span class="logo-text">懂Ｂ帝</span>
+        <small>体育赛事洞察</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#data">数据实力</a></li>
+        <li><a href="#insights">赛事洞察</a></li>
+        <li><a href="#method">分析方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅情报</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="openSubmitTop">投稿情报</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill" style="display:inline-block;font-size:.75rem;background:rgba(255,255,255,.16);color:#ffd9a8;padding:.25rem .8rem;border-radius:99px;font-weight:700;margin-bottom:1rem">赛季进行中 · 每日更新</span>
+        <h1 id="heroTitle">懂Ｂ帝：把复杂赛事讲得<span>清楚明白</span></h1>
+        <p class="hero-lead">从阵容伤停、历史交锋到盘口变化，懂Ｂ帝用结构化数据与中文表达，把足球、篮球赛前的关键信息梳理成可读的赛前情报。我们不做夸张承诺，只提供可复核的依据与长期公开的记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insights">查看赛事洞察</a>
+          <a class="btn btn-ghost" href="#method">了解分析方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4,800+</b><span>累计收录赛事场次</span></div>
+          <div class="stat"><b>62 位</b><span>签约情报分析师</span></div>
+          <div class="stat"><b>18 类</b><span>赛前数据维度</span></div>
+          <div class="stat"><b>每日 3 次</b><span>情报滚动更新节奏</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周焦点赛事">
+        <span class="pill">本周焦点</span>
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=760&q=70" alt="懂Ｂ帝分析师整理的足球场赛前情报现场图" loading="lazy" width="760" height="428">
+        <h2>欧战淘汰赛阶段：轮换深度成为分水岭</h2>
+        <p>密集赛程下，主力中场的出场时间管理直接影响攻防转换节奏，懂Ｂ帝情报组对六支热门球队的近五轮负荷做了对比拆解。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">About Dong B Di</span>
+          <h2 id="aboutTitle">懂Ｂ帝是谁：一群把数据当语言的赛事研究者</h2>
+          <p>我们相信，理解一场比赛不需要玄学，需要的是把分散的事实放在同一张表上。</p>
+        </div>
+        <p>懂Ｂ帝起步于一支业余赛事数据小组，成员包括退役青训教练、体育统计方向的研究生以及长期跟踪欧洲联赛的编辑。我们把这三种视角放在一起：教练关心训练与战术执行，统计者关心样本与偏差，编辑关心信息是否被普通人读懂。于是有了懂Ｂ帝现在的工作方式——先固定一套可复用的指标，再用中文把结论讲清楚，最后把不确定性也一并写出来。</p>
+        <ul class="about-list">
+          <li><span class="dot" aria-hidden="true"></span><div><strong>公开可复核</strong>　每条推荐背后都附带依据字段，用户可自行查验，不隐藏在付费墙之后。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><strong>语气克制</strong>　我们描述概率区间而非绝对结果，避免制造焦虑式的观赛情绪。</div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><strong>长期主义</strong>　以整赛季命中曲线评估内容质量，而不是追逐单场爆点。</div></li>
+        </ul>
+      </div>
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?auto=format&fit=crop&w=820&q=70" alt="懂Ｂ帝团队在会议室讨论足球赛事数据报表的场景" loading="lazy" width="820" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="data" class="alt" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Data Strength</span>
+        <h2 id="dataTitle">数据实力：懂Ｂ帝如何量化一场比赛</h2>
+        <p>十八个维度、三层校验，让每一份赛前情报都有出处。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>96.4%</b><span>赛前一小时情报完成率</span></div>
+        <div class="metric"><b>18 项</b><span>核心指标覆盖维度</span></div>
+        <div class="metric"><b>5 年</b><span>历史样本回溯区间</span></div>
+        <div class="metric"><b>0.83</b><span>模型长期稳定系数</span></div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.93rem">懂Ｂ帝的数据团队每日从公开赛程、官方伤停公告、次级联赛统计与场馆天气记录中抽取字段，再交由分析师完成人工校验。模型输出只作为参考起点，最终的内容判断仍然由熟悉球队的编辑完成，这是我们对“可信”二字的理解。</p>
+    </div>
+  </section>
+
+  <section id="insights" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="insightsTitle">赛事洞察：可筛选、可收藏的赛前情报库</h2>
+        <p>按项目分类或关键词检索，找到你关心的那一场。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="按项目筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="足球">足球</button>
+          <button class="chip" data-filter="篮球">篮球</button>
+          <button class="chip" data-filter="盘口">盘口解读</button>
+          <button class="chip" data-filter="伤病">伤病情报</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索球队 / 联赛 / 关键词" aria-label="搜索赛事洞察">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="足球 盘口" data-title="英超中游对决 主场压迫强度对比 懂Ｂ帝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=680&q=70" alt="英超比赛看台上球迷庆祝的场景，用于懂Ｂ帝赛前情报配图" loading="lazy" width="680" height="383">
+            <span class="tag">足球 · 盘口</span>
+          </div>
+          <div class="card-body">
+            <h3>英超中游对决：主场压迫强度正在被高估</h3>
+            <p>过去六轮主队场均高位逼抢次数回升，但对手出球路径集中在中卫斜传，实际收益有限，懂Ｂ帝建议回看控球质量而非单看抢断数。</p>
+            <div class="card-meta">
+              <span>12 月 2 日 · 阅读 3.2k</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞该情报">♡ <span class="num">128</span></button>
+                <button class="act save" type="button" aria-label="收藏该情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="篮球 伤病" data-title="篮球背靠背赛程 伤病情报 懂Ｂ帝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=680&q=70" alt="篮球馆内球员持球突破的比赛画面，懂Ｂ帝篮球伤病情报配图" loading="lazy" width="680" height="383">
+            <span class="tag">篮球 · 伤病</span>
+          </div>
+          <div class="card-body">
+            <h3>背靠背赛程下，轮换名单比首发更能说明问题</h3>
+            <p>连续两日客场作战，第二晚的替补出场时间通常上浮两成以上。懂Ｂ帝伤病情报组整理了近四周的轮换波动，提示关注第六人的临场状态。</p>
+            <div class="card-meta">
+              <span>12 月 2 日 · 阅读 2.7k</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞该情报">♡ <span class="num">94</span></button>
+                <button class="act save" type="button" aria-label="收藏该情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="足球 伤病" data-title="欧战周中赛 轮换信号 懂Ｂ帝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=680&q=70" alt="足球比赛角球进攻时的禁区混战，懂Ｂ帝欧战周中赛情报配图" loading="lazy" width="680" height="383">
+            <span class="tag">足球 · 伤病</span>
+          </div>
+          <div class="card-body">
+            <h3>周中欧战与周末联赛之间，轮换信号提前 48 小时出现</h3>
+            <p>训练课分组传球时长缩短、边锋改练定位球，往往意味着主教练已在中前场做准备。懂Ｂ帝把这类细节纳入周中情报的固定观察项。</p>
+            <div class="card-meta">
+              <span>12 月 1 日 · 阅读 2.4k</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞该情报">♡ <span class="num">117</span></button>
+                <button class="act save" type="button" aria-label="收藏该情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="盘口" data-title="盘口解读 亚洲盘走势 懂Ｂ帝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=680&q=70" alt="运动数据分析屏幕上的走势曲线，用于懂Ｂ帝盘口解读配图" loading="lazy" width="680" height="383">
+            <span class="tag">盘口解读</span>
+          </div>
+          <div class="card-body">
+            <h3>读懂亚洲盘水位变化：先看量，再看时间点</h3>
+            <p>开盘后的第一波水位调整通常来自封单结构，临近开赛前的第三次变动才更接近真实资金流向。懂Ｂ帝盘口专栏给出三个可复核的观察窗口。</p>
+            <div class="card-meta">
+              <span>11 月 30 日 · 阅读 4.1k</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞该情报">♡ <span class="num">162</span></button>
+                <button class="act save" type="button" aria-label="收藏该情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="篮球 盘口" data-title="篮球第四节节奏 盘口解读 懂Ｂ帝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=680&q=70" alt="篮球比赛中投手出手瞬间，懂Ｂ帝篮球盘口解读配图" loading="lazy" width="680" height="383">
+            <span class="tag">篮球 · 盘口</span>
+          </div>
+          <div class="card-body">
+            <h3>第四节节奏换算：三分出手占比如何影响总分盘</h3>
+            <p>当一支球队近五场三分出手占比上升超过六个百分点，比赛末节的得分效率往往同步抬升。懂Ｂ帝用可见数据说明这一现象，而非预测结果。</p>
+            <div class="card-meta">
+              <span>11 月 29 日 · 阅读 1.9k</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞该情报">♡ <span class="num">73</span></button>
+                <button class="act save" type="button" aria-label="收藏该情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="足球" data-title="青训出身球员出场时间 懂Ｂ帝">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=680&q=70" alt="足球训练场上年轻球员进行传接球练习，懂Ｂ帝青训数据配图" loading="lazy" width="680" height="383">
+            <span class="tag">足球</span>
+          </div>
+          <div class="card-body">
+            <h3>青训出身球员的出场时间，正在改变联赛的战术保守度</h3>
+            <p>当一支球队同时启用两名 U21 球员时，边路回追距离的分布曲线会明显外扩。懂Ｂ帝以三个联赛的季度数据做了横向对照。</p>
+            <div class="card-meta">
+              <span>11 月 28 日 · 阅读 2.1k</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-label="点赞该情报">♡ <span class="num">86</span></button>
+                <button class="act save" type="button" aria-label="收藏该情报">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="resultHint" style="margin-top:1rem;font-size:.85rem;color:var(--muted)" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="wrap split">
+      <div class="article-panel">
+        <div class="section-head">
+          <span class="eyebrow">Methodology</span>
+          <h2 id="methodTitle">懂Ｂ帝的分析方法：从字段到结论的四步</h2>
+          <p>把判断拆成可讨论的步骤，是减少情绪干扰最有效的方式。</p>
+        </div>
+        <h3>第一步：把赛程环境写清楚</h3>
+        <p>赛程密度、旅行距离、场地天气与被忽略的时区变化，都会改变球队的实际可用体能。懂Ｂ帝在每周初先把这些环境字段固定下来，避免临场被情绪覆盖。一个典型例子是两支球队在七日内的第三场比赛，此时参考近期数据的窗口应当缩短到三轮，而不是机械套用十轮均值。</p>
+        <h3>第二步：用可获取的公开信号校准伤停</h3>
+        <p>官方伤停名单往往滞后于实际训练状态。懂Ｂ帝把训练分组、热身赛出场与首发预测三种来源交叉核对，形成“可能缺席”和“确认缺席”两个层级。我们始终把不确定性写在明面上，因为任何一份情报的价值，都取决于使用者是否知道它有多可靠。</p>
+        <h3>第三步：区分“事件”与“结构”</h3>
+        <p>一次红牌是事件，防守结构的松动才是结构。懂Ｂ帝在写赛事洞察时，会刻意排除偶然事件的放大效应，把分析重心放在球队过去十场重复出现的模式上——例如边后卫前插的时机、定位球防守的站位习惯、替补上场的战术角色。这些重复出现的模式，才是可以被讨论和被检验的对象。</p>
+        <h3>第四步：把结论写成可复核的句子</h3>
+        <p>一份好的赛前情报，读者应该能在一分钟之内看明白依据、判断与边界。懂Ｂ帝的编辑规范要求每条结论都附上至少两项数据出处，并明确写出“这条判断在什么条件下会失效”。这种写法牺牲了一部分简洁感，却换来了长期的可信度。</p>
+      </div>
+      <aside class="side-panel">
+        <div class="side-card">
+          <h4>高频关注标签</h4>
+          <div class="tag-cloud">
+            <span>懂Ｂ帝</span>
+            <span>赛前情报</span>
+            <span>足球分析</span>
+            <span>篮球分析</span>
+            <span>盘口解读</span>
+            <span>伤停更新</span>
+            <span>数据建模</span>
+            <span>轮换深度</span>
+            <span>定位球战术</span>
+          </div>
+        </div>
+        <div class="side-card">
+          <h4>每周更新节奏</h4>
+          <p>周一：赛程环境与轮换预报<br>周三：欧战周中附加情报<br>周五：周末联赛全量情报<br>周日晚：整周复盘与命中曲线</p>
+        </div>
+        <div class="side-card">
+          <h4>理性提示</h4>
+          <p>懂Ｂ帝提供的是信息整理与分析方法，不构成任何结果承诺。请把观赛重心放在体育本身带来的乐趣上，量力而行。</p>
+          <button class="act" id="copyLink" type="button" style="margin-top:.7rem">🔗 复制本页链接</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Newsroom</span>
+        <h2 id="newsTitle">懂Ｂ帝动态：赛季中段信息更新记录</h2>
+        <p>情报团队公开的季度性进展与产品更新。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <strong>冬季密集赛程情报模板上线</strong>
+          <p>新增球员体能负荷与轮换概率两项字段，覆盖欧洲五大联赛与亚洲主要杯赛。懂Ｂ帝编辑组同步更新了写作规范，要求每条情报标注数据窗口长度。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <strong>篮球伤病情报模块完成第二轮校验</strong>
+          <p>引入训练出勤记录与官方名单交叉比对机制，把“赛前不确定状态”单独列为一档，减少读者对首发预测的误读。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <strong>发布长期命中曲线公开页面</strong>
+          <p>以整赛季为单位的统计口径取代单场排名，懂Ｂ帝希望通过更长的周期，帮助读者建立对信息质量的合理预期。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+          <strong>新赛季情报库扩容至六个联赛</strong>
+          <p>新增两个次级联赛的数据抓取通道，赛前情报完成率从九成提升至接近全覆盖，编辑审核流程同步扩展到双人复核。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于懂Ｂ帝的内容边界、更新机制与使用方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>懂Ｂ帝的赛前情报包含哪些内容？</summary>
+          <div class="answer">每份情报通常包含赛程环境、伤停与轮换、近期结构数据、盘口变化记录与一条可复核的判断结论。针对足球与篮球项目，指标权重略有差异，但格式保持一致，便于横向比较。</div>
+        </details>
+        <details>
+          <summary>为什么懂Ｂ帝不给出具体比分预测？</summary>
+          <div class="answer">比分属于高方差结果，容易被偶然事件主导。懂Ｂ帝更倾向于描述球队的结构性特征与概率区间，让读者理解判断的依据，而不是记住一个数字。</div>
+        </details>
+        <details>
+          <summary>情报更新频率是怎样的？</summary>
+          <div class="answer">每日滚动更新三次：上午发布赛程环境，午后补充伤停与轮换信号，赛前两小时完成最终校验。遇到赛程临时调整，编辑组会在四十分钟内发布更正说明。</div>
+        </details>
+        <details>
+          <summary>如何判断一条情报是否可靠？</summary>
+          <div class="answer">看它是否写明了数据窗口、来源类型与失效条件。懂Ｂ帝要求所有结论都能被读者找到对应字段，若某个结论缺少出处，编辑组会主动下架并重新核对。</div>
+        </details>
+        <details>
+          <summary>订阅情报会有推送打扰吗？</summary>
+          <div class="answer">订阅后每周收到一封汇总邮件，包含当周重点赛事与环境提醒。我们不使用即时弹窗式推送，也不向第三方共享邮箱信息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">订阅懂Ｂ帝每周情报汇总</h2>
+          <p>每周一封信，汇总赛程环境、器伤病更新方法与当周重点赛事的分析要点。免费订阅，随时退出。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>懂Ｂ帝</h4>
+        <p>懂Ｂ帝是一个专注足球与篮球赛事分析的中文体育数据平台，通过结构化字段、公开来源与人工校验，为观赛者提供可复核的赛前情报与分析方法。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#data">数据实力</a></li>
+          <li><a href="#insights">赛事洞察</a></li>
+          <li><a href="#method">分析方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅情报</a></li>
+          <li><a href="#" id="openSubmit">投稿入口</a></li>
+          <li><a href="#" id="openReport">问题反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>理性提示</h4>
+        <p>懂Ｂ帝所提供的赛事分析属于信息整理与观点表达，不构成任何结果承诺。请在合法合规的前提下使用本平台内容，享受体育本身的乐趣。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 懂Ｂ帝 · 体育赛事洞察</span>
+      <span>关键词：懂Ｂ帝 · 体育赛事预测 · 足球篮球分析 · 盘口解读</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="openReportFab" type="button" title="问题反馈" aria-label="问题反馈">!</button>
+  <button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">向懂Ｂ帝投稿情报</h3>
+    <p>如果你观察到值得记录的赛前线索，欢迎提交给我们。编辑组会在一周内完成核对并回复。</p>
+    <form id="submitForm">
+      <label for="subTitle">线索标题</label>
+      <input id="subTitle" type="text" placeholder="例如：某队主力中卫周三未参加合练" required>
+      <label for="subCat">所属项目</label>
+      <select id="subCat">
+        <option>足球</option>
+        <option>篮球</option>
+        <option>盘口解读</option>
+        <option>伤病情报</option>
+      </select>
+      <label for="subDesc">线索说明</label>
+      <textarea id="subDesc" rows="4" placeholder="描述你看到的时间、地点与细节，越具体越便于核对"></textarea>
+      <div class="modal-actions">
+        <button class="ghost" type="button" data-close="submitModal">取消</button>
+        <button class="solid" type="submit">提交线索</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈与纠错</h3>
+    <p>发现内容有误或需要补充？告诉我们具体位置，编辑组会尽快处理。</p>
+    <form id="reportForm">
+      <label for="reportType">反馈类型</label>
+      <select id="reportType">
+        <option>数据错误</option>
+        <option>伤停信息过期</option>
+        <option>表述不清晰</option>
+        <option>其他建议</option>
+      </select>
+      <label for="reportText">详细说明</label>
+      <textarea id="reportText" rows="4" placeholder="请写明栏目名称与具体字段" required></textarea>
+      <div class="modal-actions">
+        <button class="ghost" type="button" data-close="reportModal">取消</button>
+        <button class="solid" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 顶部进度条 */
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + '%';
+    var top = document.getElementById('toTop');
+    if(h.scrollTop > 420){ top.classList.add('show'); } else { top.classList.remove('show'); }
+    /* 导航高亮 */
+    var links = mainNav.querySelectorAll('a');
+    var current = '';
+    links.forEach(function(a){
+      var target = document.querySelector(a.getAttribute('href'));
+      if(target && target.getBoundingClientRect().top <= 140){ current = a.getAttribute('href'); }
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === current);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchCat = (activeFilter === 'all') || cat.indexOf(activeFilter) !== -1;
+      var matchKey = !keyword || title.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var ok = matchCat && matchKey;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.textContent = '没有找到匹配的赛事洞察，试试更换关键词或切换分类。';
+        grid.appendChild(d);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    hint.textContent = '当前显示 ' + shown + ' 条赛事洞察' + (keyword ? '（关键词：' + keyword + '）' : '');
+  }
+
+  document.getElementById('filters').addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    document.querySelectorAll('#filters .chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    keyword = searchInput.value.trim();
+    applyFilter();
+    if(keyword && document.querySelectorAll('#cardGrid .card:not([style*="none"])').length === 0){
+      toast('未检索到相关情报，已提示可用分类');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ keyword=''; applyFilter(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  applyFilter();
+
+  /* 点赞 & 收藏 */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var numEl = like.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(like.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        like.firstChild.nodeValue = '♥ ';
+        toast('已为本条洞察点赞');
+      } else {
+        numEl.textContent = n - 1;
+        like.firstChild.nodeValue = '♡ ';
+        toast('已取消点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      if(save.classList.toggle('saved')){
+        save.textContent = '★ 已收藏';
+        toast('已收藏，可在个人清单中查看');
+      } else {
+        save.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    var focusable = m.querySelector('input, textarea, select, button');
+    if(focusable) focusable.focus();
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.remove('open');
+  }
+  document.addEventListener('click', function(e){
+    var closeBtn = e.target.closest('[data-close]');
+    if(closeBtn){ closeModal(closeBtn.getAttribute('data-close')); return; }
+    if(e.target.classList.contains('modal-backdrop')){ e.target.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal('submitModal'); });
+  document.getElementById('openSubmitTop').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(e){ e.preventDefault(); openModal('reportModal'); });
+  document.getElementById('openReportFab').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ toast('请填写线索标题'); return; }
+    closeModal('submitModal');
+    this.reset();
+    toast('线索已提交，编辑组将在一周内核对回复');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){ toast('请填写详细说明'); return; }
+    closeModal('reportModal');
+    this.reset();
+    toast('反馈已收到，感谢你帮助我们改进内容');
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      msg.style.color = '#ffc9a1';
+      return;
+    }
+    msg.textContent = '订阅成功，下周一将收到懂Ｂ帝情报汇总。';
+    msg.style.color = '#ffd9a8';
+    this.reset();
+    toast('订阅成功，请查收确认邮件');
+  });
+})();
+</script>
+</body>
+</html>
